@@ -1,0 +1,225 @@
+airplane	Airplane scenes contain parked aircraft with elongated fuselages and wings, usually arranged on runways, aprons, or taxiways with hard concrete surfaces.
+airplane	From overhead view, airplanes appear as bright cross-shaped objects with shadows, service roads, terminal edges, and open airport pavement nearby.
+airplane	This class is characterized by multiple aircraft bodies, regular spacing, runway markings, apron grids, and sparse vegetation outside airport infrastructure.
+airplane	Remote sensing images of airplanes show distinct wing-tail geometry, high contrast against asphalt, and co-occurring hangars, gates, or taxi lanes.
+airplane	Airplane areas often include linear runways, parking stands, service vehicles, and large paved regions where aircraft shapes dominate the scene.
+airport	Airport scenes show large runway systems, taxiways, terminal buildings, aprons, and broad paved surfaces arranged in a planned transportation layout.
+airport	An aerial airport image contains long straight runways, parallel markings, aircraft parking areas, service roads, and open buffer land around facilities.
+airport	Spatial structure is dominated by elongated asphalt strips, intersecting taxiways, terminal blocks, hangars, and regular airport infrastructure patterns.
+airport	Airport texture combines smooth concrete, painted line markings, rectangular buildings, grass margins, and occasional parked aircraft or vehicles.
+airport	Typical objects include runways, aprons, terminals, hangars, aircraft, access roads, and open safety zones with highly geometric organization.
+baseball_diamond	Baseball diamond scenes contain a diamond-shaped infield, circular or fan-shaped outfield, bases, pitcher's mound, and surrounding sports grounds.
+baseball_diamond	From above, the class is recognized by tan infield soil contrasting with green grass and a symmetric baseball field geometry.
+baseball_diamond	Baseball fields often appear beside schools or parks, with fences, tracks, parking lots, and rectangular buildings around the playing area.
+baseball_diamond	The spatial layout includes a clear home plate corner, two foul lines, curved outfield boundary, and repeated sports-field textures.
+baseball_diamond	Remote sensing images show a distinctive diamond pattern, light dirt surface, surrounding vegetation, and occasional bleachers or service paths.
+basketball_court	Basketball court scenes show small rectangular paved courts, painted boundary lines, central circles, and often multiple adjacent courts in rows.
+basketball_court	Overhead images include compact sports surfaces with high-contrast markings, nearby school buildings, playgrounds, parking lots, or residential blocks.
+basketball_court	The class is defined by regular rectangular geometry, smooth asphalt or concrete texture, hoop positions, and repeated court layouts.
+basketball_court	Basketball courts frequently appear as colored or gray rectangles embedded in campuses, parks, or recreation areas with pedestrian paths.
+basketball_court	Spatial cues include court line grids, paired hoops, open hard surfaces, and surrounding fences or trees separating the sports area.
+beach	Beach scenes contain light sand strips along coastlines, adjacent seawater, wave patterns, and a boundary between land and water.
+beach	From overhead, beaches show smooth pale texture, curved shoreline geometry, surf foam, shallow water gradients, and sparse built structures.
+beach	Typical context includes ocean, lakeside water, dunes, coastal vegetation, umbrellas, boats, roads, or resort buildings near the shore.
+beach	The class is characterized by elongated sandy zones, irregular coast edges, blue water surfaces, and soft texture contrast with inland areas.
+beach	Remote sensing beach images show natural shoreline layout, sand-water transitions, wave streaks, and open recreational coastal space.
+bridge	Bridge scenes show linear elevated structures crossing rivers, roads, valleys, or railways, with approach roads aligned on both sides.
+bridge	Overhead bridges appear as narrow straight or curved bands spanning water or terrain gaps, often casting shadows and connecting transport networks.
+bridge	Typical objects include deck surfaces, piers, road lanes, rail tracks, riverbanks, nearby intersections, and vehicles on the crossing.
+bridge	The class has strong linear geometry, repeated support patterns, high contrast with water or vegetation, and continuity of roads across obstacles.
+bridge	Bridge images contain engineered crossing structures, approach ramps, embankments, and surrounding water or land features defining the span.
+chaparral	Chaparral scenes show dense low shrubs, dry vegetation, irregular natural texture, and limited human-made structures.
+chaparral	The overhead pattern is mottled green-brown vegetation with patchy bushes, exposed soil, and rugged terrain under semi-arid conditions.
+chaparral	Spatial layout lacks regular grids; it contains natural shrub clusters, small clearings, slopes, and rough texture variations.
+chaparral	Remote sensing chaparral images often include scrubland, sparse trees, dry channels, hillside vegetation, and nonuniform plant density.
+chaparral	The class is identified by coarse natural texture, low vegetation canopy, brown soil background, and absence of urban or agricultural geometry.
+church	Church scenes contain prominent religious buildings, often with tower, steeple, cross-shaped roof, courtyard, parking, and surrounding urban blocks.
+church	From above, churches may show large roof forms, adjacent plazas, paths, trees, and regular building footprints in a community setting.
+church	Typical context includes a central church structure, nearby roads, residential areas, lawns, parking lots, and sometimes cemetery-like open spaces.
+church	The class is characterized by distinctive architecture, high roof contrast, symmetric building layout, and public-space surroundings.
+church	Remote sensing images show a religious building complex with paved access, landscaped areas, and neighboring urban or suburban textures.
+circular_farmland	Circular farmland scenes show round crop fields created by center-pivot irrigation, with circular boundaries and radial texture patterns.
+circular_farmland	Overhead imagery reveals green or brown circles embedded in agricultural land, often with central pivot points and service tracks.
+circular_farmland	The class is defined by large circular geometry, crop texture variation, irrigation rings, and surrounding rectangular or bare fields.
+circular_farmland	Typical objects include pivot irrigation systems, farm roads, adjacent plots, soil patches, and vegetation with seasonal color differences.
+circular_farmland	Spatial layout contains repeated circles or partial circles, smooth crop surfaces, and clear contrast between cultivated and uncultivated land.
+cloud	Cloud scenes contain bright white or gray cloud masses obscuring ground objects, with soft edges and shadowed regions.
+cloud	Remote sensing images of clouds show irregular fluffy texture, high reflectance, diffuse boundaries, and limited visible land-cover structure.
+cloud	The class is characterized by atmospheric cover, layered cloud forms, shadows on the surface, and absence of clear ground patterns.
+cloud	Clouds appear as amorphous patches with variable brightness, smooth-to-turbulent texture, and sometimes blue water or land glimpsed below.
+cloud	Spatial cues include non-geometric shapes, soft gradients, high brightness, and natural atmospheric formations dominating the image.
+commercial_area	Commercial area scenes contain dense buildings, shopping blocks, large roofs, parking lots, service roads, and organized urban infrastructure.
+commercial_area	Overhead commercial districts show rectangular warehouses or malls, many parked cars, wide roads, loading zones, and mixed paved surfaces.
+commercial_area	The class is defined by high impervious surface coverage, large building footprints, regular road access, and sparse vegetation.
+commercial_area	Typical context includes retail centers, office blocks, parking areas, intersections, signage-like roof structures, and surrounding urban neighborhoods.
+commercial_area	Remote sensing images show clustered commercial buildings, geometric pavement texture, vehicle patterns, and strong artificial land-use organization.
+dense_residential	Dense residential scenes show tightly packed houses or apartment blocks, narrow roads, small courtyards, and limited open space.
+dense_residential	From overhead, the class has many small roof footprints, regular street grids, high building density, and mixed roof colors.
+dense_residential	Typical objects include compact dwellings, alleys, trees, parked vehicles, small yards, and continuous urban texture.
+dense_residential	Spatial layout is dominated by repeated residential roofs, close spacing, block-level organization, and high built-up coverage.
+dense_residential	Remote sensing images show dense housing clusters with fine-grained texture, road networks, and occasional community facilities.
+desert	Desert scenes show bare sand or rock surfaces, dunes, dry channels, sparse vegetation, and little human activity.
+desert	Overhead desert imagery contains uniform tan or reddish texture, wind-shaped landforms, low contrast, and broad open terrain.
+desert	The class is characterized by arid land cover, minimal buildings, irregular dune ridges, exposed soil, and scarce water.
+desert	Typical context includes sandy plains, rocky patches, dry washes, shadows from terrain relief, and absence of organized urban patterns.
+desert	Remote sensing desert scenes have smooth natural texture, warm colors, sparse shrubs, and large continuous barren surfaces.
+forest	Forest scenes contain dense tree canopy, continuous green texture, irregular natural boundaries, and minimal visible built structures.
+forest	From above, forests appear as rough dark-green surfaces with canopy shadows, varying tree heights, and natural patch edges.
+forest	The class is defined by high vegetation density, non-geometric texture, possible trails or clearings, and terrain-following patterns.
+forest	Typical objects include trees, woodland gaps, streams, roads at edges, and mixed canopy colors depending on species or season.
+forest	Remote sensing forest images show continuous vegetation cover, organic spatial structure, and little impervious surface.
+freeway	Freeway scenes show multi-lane high-speed roads, parallel carriageways, ramps, medians, and vehicles arranged along linear corridors.
+freeway	Overhead views include long asphalt bands, lane markings, interchanges, service roads, sound barriers, and surrounding urban or rural land.
+freeway	The class is characterized by strong linear geometry, divided lanes, smooth pavement texture, and traffic flow patterns.
+freeway	Typical context includes bridges, ramps, cloverleaf segments, roadside vegetation, parking areas, and adjacent industrial or residential zones.
+freeway	Remote sensing freeway images show continuous transport infrastructure with wide road width, regular markings, and engineered curvature.
+golf_course	Golf course scenes contain manicured fairways, putting greens, sand bunkers, water hazards, and winding cart paths.
+golf_course	From above, golf courses show irregular green patches, smooth grass texture, tree belts, ponds, and pale sand traps.
+golf_course	The class is defined by landscaped recreational layout, curved fairways, repeated holes, and contrast between greens and rough areas.
+golf_course	Typical objects include fairways, greens, bunkers, ponds, clubhouses, paths, and surrounding residential or park-like vegetation.
+golf_course	Remote sensing images show designed open green space with organic but planned patterns and distinctive sand-water features.
+ground_track_field	Ground track field scenes show oval running tracks surrounding central sports fields, with lanes, turf, and nearby school facilities.
+ground_track_field	Overhead imagery reveals elliptical track geometry, reddish or gray lane surfaces, green interior, and surrounding courts or buildings.
+ground_track_field	The class is characterized by clear oval shape, repeated lane markings, stadium-like context, and organized recreation layout.
+ground_track_field	Typical objects include running track, football or soccer field, bleachers, school buildings, paths, and parking areas.
+ground_track_field	Remote sensing track fields show smooth sports surfaces, symmetric geometry, and high contrast with adjacent urban texture.
+harbor	Harbor scenes contain docks, piers, ships, water basins, cranes, storage yards, and shoreline industrial infrastructure.
+harbor	From overhead, harbors show linear quays, moored vessels, dark water surfaces, container areas, and access roads.
+harbor	The class is defined by water-land interface, man-made docking structures, boat shapes, and dense port equipment or warehouses.
+harbor	Typical objects include ships, docks, piers, breakwaters, cranes, parking lots, warehouses, and navigation channels.
+harbor	Remote sensing harbor images show organized maritime transport facilities, strong shoreline geometry, and contrast between water and built surfaces.
+industrial_area	Industrial area scenes contain factories, warehouses, tanks, chimneys, loading yards, roads, and large impervious surfaces.
+industrial_area	Overhead industrial zones show large rectangular roofs, storage lots, trucks, pipelines, machinery yards, and sparse vegetation.
+industrial_area	The class is characterized by heavy infrastructure, coarse artificial texture, regular building blocks, and utility or production facilities.
+industrial_area	Typical context includes factories, workshops, parking, rail spurs, storage tanks, smokestacks, and wide service roads.
+industrial_area	Remote sensing industrial images show dense built-up production land with geometric roofs and functional outdoor storage areas.
+intersection	Intersection scenes show road crossings, turning lanes, traffic islands, lane markings, and vehicles converging from multiple directions.
+intersection	From overhead, intersections have X, T, or complex junction geometry, asphalt surfaces, crosswalks, medians, and adjacent urban blocks.
+intersection	The class is defined by connected road arms, lane patterns, signalized junction layouts, and surrounding sidewalks or buildings.
+intersection	Typical objects include road lanes, crosswalks, traffic islands, vehicles, turning ramps, street trees, and nearby commercial or residential parcels.
+intersection	Remote sensing intersections show engineered transport nodes with strong geometric organization and high-contrast pavement markings.
+island	Island scenes contain land masses surrounded by water, often with beaches, vegetation, cliffs, or small built structures.
+island	Overhead island imagery shows clear water-land boundaries, irregular coastlines, interior vegetation, sand fringes, and surrounding ocean or lake.
+island	The class is characterized by enclosed landform geometry, shoreline texture, water context, and limited road or settlement patterns.
+island	Typical objects include beaches, rocky coast, trees, small buildings, docks, boats, and shallow water color gradients.
+island	Remote sensing island scenes show isolated terrain surrounded by water with natural coastal structure dominating the image.
+lake	Lake scenes show large inland water surfaces with smooth texture, shoreline vegetation, docks, beaches, or adjacent roads.
+lake	From above, lakes appear as dark blue or green water bodies with irregular boundaries and reflections or wave patterns.
+lake	The class is defined by open standing water, natural shoreline geometry, surrounding vegetation or urban edges, and low internal texture.
+lake	Typical context includes water, banks, wetlands, boats, piers, parks, roads, and residential or forested surroundings.
+lake	Remote sensing lake images show broad water surfaces, land-water contrast, shoreline curves, and occasional small islands or docks.
+meadow	Meadow scenes contain open grassland, low vegetation, smooth green texture, and few buildings or trees.
+meadow	Overhead meadows show continuous grassy surfaces, natural boundaries, scattered shrubs, paths, and seasonal color variation.
+meadow	The class is characterized by low, uniform vegetation, lack of crop rows, sparse objects, and open natural terrain.
+meadow	Typical context includes grass fields, wild vegetation, small tracks, forest edges, streams, and gentle terrain changes.
+meadow	Remote sensing meadow images show soft natural texture, broad open green areas, and little artificial structure.
+medium_residential	Medium residential scenes show moderately spaced houses or apartment blocks, roads, yards, trees, and neighborhood facilities.
+medium_residential	From overhead, the class has residential roofs with visible spacing, street networks, gardens, and more vegetation than dense housing.
+medium_residential	The spatial layout includes blocks of dwellings, driveways, small open spaces, tree cover, and regular neighborhood roads.
+medium_residential	Typical objects include houses, apartment buildings, courtyards, parking, sidewalks, trees, and small community buildings.
+medium_residential	Remote sensing medium residential images show balanced built-up and vegetation texture with organized but not overcrowded housing.
+mobile_home_park	Mobile home park scenes contain many small elongated homes arranged in regular rows, narrow roads, and compact lots.
+mobile_home_park	Overhead imagery shows repeated rectangular trailers, uniform spacing, small yards, driveways, and limited large buildings.
+mobile_home_park	The class is characterized by dense modular housing, grid-like parcel layout, light roof colors, and internal access roads.
+mobile_home_park	Typical context includes mobile homes, carports, small vehicles, trees, service roads, and nearby residential or commercial land.
+mobile_home_park	Remote sensing mobile home parks show repetitive narrow structures and strong regularity at a small residential scale.
+mountain	Mountain scenes show rugged terrain, ridges, slopes, shadows, rock outcrops, and vegetation varying with elevation.
+mountain	From above, mountains have strong relief texture, irregular landforms, steep shadow gradients, and natural drainage patterns.
+mountain	The class is characterized by topographic variation, non-geometric layout, exposed rock or forest cover, and limited buildings.
+mountain	Typical objects include ridgelines, valleys, cliffs, trails, sparse roads, snow patches, and natural vegetation zones.
+mountain	Remote sensing mountain images show high terrain roughness, shaded slopes, and organic landform patterns.
+overpass	Overpass scenes show elevated roads crossing other roads or railways, with ramps, shadows, bridge decks, and traffic corridors.
+overpass	Overhead images include layered transport structures, curved approach ramps, lane markings, pillars, and intersecting road networks.
+overpass	The class is defined by vertical separation of roads, strong shadows, engineered geometry, and complex pavement patterns.
+overpass	Typical objects include bridge decks, ramps, lanes, medians, vehicles, support structures, and surrounding urban land use.
+overpass	Remote sensing overpasses show multi-level transportation infrastructure with crossing linear elements and regular road design.
+palace	Palace scenes contain large monumental buildings, symmetric courtyards, gardens, plazas, walls, and formal landscape layouts.
+palace	From overhead, palaces show ornate roof complexes, axial organization, surrounding open squares, trees, and cultural-site geometry.
+palace	The class is characterized by historic or ceremonial architecture, large building footprint, planned grounds, and distinctive roof patterns.
+palace	Typical objects include palace halls, courtyards, gardens, paths, walls, parking, and surrounding urban or park areas.
+palace	Remote sensing palace images show formal spatial symmetry, prominent central structures, and landscaped or paved public space.
+parking_lot	Parking lot scenes show large paved areas filled with many parked vehicles, lane aisles, markings, and adjacent buildings.
+parking_lot	Overhead parking lots have regular rows of small car shapes, asphalt texture, painted lines, and access roads.
+parking_lot	The class is defined by repetitive vehicle patterns, open impervious surface, rectangular lot geometry, and sparse vegetation islands.
+parking_lot	Typical context includes malls, stadiums, offices, roads, sidewalks, lighting poles, and landscaped dividers.
+parking_lot	Remote sensing parking lots show dense small bright objects in ordered rows on smooth paved ground.
+railway	Railway scenes contain long parallel tracks, ballast texture, rail corridors, switches, stations, and adjacent industrial or urban land.
+railway	From above, railways appear as thin parallel lines with regular spacing, linear continuity, and occasional sidings or yards.
+railway	The class is characterized by elongated transport infrastructure, gravel bed texture, track geometry, and surrounding service roads.
+railway	Typical objects include rails, sleepers, platforms, trains, warehouses, signals, crossings, and vegetation along corridors.
+railway	Remote sensing railway images show strong linear patterns and repeated parallel elements distinct from roads.
+railway_station	Railway station scenes show platforms, tracks, station buildings, canopies, trains, parking, and access roads.
+railway_station	Overhead railway stations include multiple parallel tracks, long platform roofs, pedestrian areas, and dense transport infrastructure.
+railway_station	The class is defined by rail-track clusters, station facilities, linear platforms, and surrounding urban or parking context.
+railway_station	Typical objects include trains, platforms, station halls, footbridges, parking lots, roads, and nearby commercial buildings.
+railway_station	Remote sensing railway station images show organized rail facilities with repeated tracks and prominent passenger or freight structures.
+rectangular_farmland	Rectangular farmland scenes contain crop fields divided into regular rectangular plots, straight boundaries, and farm roads.
+rectangular_farmland	From above, fields show geometric parcels with varying crop colors, row textures, irrigation lines, and soil patches.
+rectangular_farmland	The class is characterized by grid-like agricultural layout, sharp plot edges, repeated rectangles, and seasonal vegetation differences.
+rectangular_farmland	Typical objects include cultivated plots, farm tracks, irrigation channels, hedgerows, bare soil, and scattered farm buildings.
+rectangular_farmland	Remote sensing rectangular farmland images show highly organized rural land with linear boundaries and crop texture variation.
+river	River scenes show elongated flowing water bodies, curved channels, banks, bridges, floodplains, and riparian vegetation.
+river	Overhead rivers appear as sinuous dark or muddy water strips with irregular width and natural shoreline patterns.
+river	The class is characterized by continuous watercourse geometry, meanders, sediment bars, vegetation along banks, and surrounding land use.
+river	Typical objects include water channel, sandbars, bridges, levees, wetlands, roads, and adjacent farmland or urban areas.
+river	Remote sensing river images show directional water flow, winding boundaries, and contrast between water and land.
+roundabout	Roundabout scenes show circular traffic islands with roads entering from several directions, lane markings, and vehicles.
+roundabout	From above, roundabouts have a central circle, radial road arms, curved lanes, and landscaped or paved islands.
+roundabout	The class is defined by circular road geometry, controlled traffic flow, medians, and surrounding urban road network.
+roundabout	Typical objects include central island, entering lanes, crosswalks, vehicles, trees, sidewalks, and nearby buildings.
+roundabout	Remote sensing roundabouts show compact circular transport nodes with strong geometric symmetry.
+runway	Runway scenes show long straight airport strips with smooth pavement, centerlines, threshold markings, and safety areas.
+runway	Overhead runways appear as very elongated rectangles or bands, often with parallel taxiways and open grass margins.
+runway	The class is characterized by high length-to-width ratio, painted markings, clear approach zones, and airport context.
+runway	Typical objects include runway pavement, numbers, centerlines, taxiways, aprons, lights, and surrounding open land.
+runway	Remote sensing runway images show linear airport infrastructure designed for takeoff and landing, with minimal obstacles.
+sea_ice	Sea ice scenes contain floating ice sheets, cracks, leads, snow-covered surfaces, and dark water gaps.
+sea_ice	From above, sea ice shows irregular white and blue patterns, fragmented floes, ridges, and smooth frozen texture.
+sea_ice	The class is characterized by polar marine surface, high brightness, fracture networks, and limited land or built objects.
+sea_ice	Typical objects include ice floes, melt ponds, open-water channels, snow cover, and shadowed ridges.
+sea_ice	Remote sensing sea ice images show natural frozen-water texture with broken geometric and organic ice patterns.
+ship	Ship scenes contain vessels on water, docks, wakes, hull shapes, and sometimes port infrastructure.
+ship	Overhead ships appear as elongated bright objects on dark water, with decks, shadows, wakes, or mooring lines.
+ship	The class is characterized by boat or ship geometry, water background, strong object contrast, and maritime context.
+ship	Typical objects include cargo ships, boats, piers, harbor basins, waves, cranes, and shoreline facilities.
+ship	Remote sensing ship images show clear vessel outlines and surrounding water texture, often near ports or channels.
+snowberg	Snowberg scenes show snow-covered mountains or icebergs, bright white surfaces, rugged relief, shadows, and cold-region terrain.
+snowberg	From above, snowbergs contain high-reflectance snow and ice, dark cracks, steep slopes, and strong blue-gray shadows.
+snowberg	The class is characterized by frozen landforms, irregular ridges, limited vegetation, and natural high-altitude or polar context.
+snowberg	Typical objects include snow fields, ice ridges, crevasses, rocky exposures, shadowed valleys, and frozen terrain.
+snowberg	Remote sensing snowberg images show bright icy texture with rough topography and minimal human structures.
+sparse_residential	Sparse residential scenes show low-density houses, larger yards, roads, trees, and open land between buildings.
+sparse_residential	Overhead sparse neighborhoods have separated roof footprints, visible vegetation, driveways, and irregular suburban or rural layout.
+sparse_residential	The class is characterized by low building density, mixed natural and built surfaces, and more open space than medium residential areas.
+sparse_residential	Typical objects include detached houses, gardens, trees, small roads, fields, parking, and scattered community structures.
+sparse_residential	Remote sensing sparse residential images show dispersed housing patterns embedded in vegetation or rural land.
+stadium	Stadium scenes contain large sports arenas, oval or rectangular stands, fields, tracks, parking, and access roads.
+stadium	From above, stadiums show prominent enclosed geometry, spectator seating rings, central playing field, and nearby paved areas.
+stadium	The class is characterized by large venue footprint, symmetric structure, surrounding parking lots, and organized sports infrastructure.
+stadium	Typical objects include stands, field, running track, entrances, parking, roads, lighting towers, and adjacent sports facilities.
+stadium	Remote sensing stadium images show a dominant arena structure with strong geometric boundaries and recreational context.
+storage_tank	Storage tank scenes show circular industrial tanks, containment basins, pipes, service roads, and nearby refinery or warehouse areas.
+storage_tank	Overhead storage tanks appear as repeated circles with shadows, metallic roofs, regular spacing, and industrial yard texture.
+storage_tank	The class is defined by clustered round tanks, artificial surfaces, pipelines, access roads, and sparse vegetation.
+storage_tank	Typical objects include oil or water tanks, containment walls, pumps, industrial buildings, vehicles, and paved service areas.
+storage_tank	Remote sensing storage tank images show distinctive circular structures arranged in industrial complexes.
+tennis_court	Tennis court scenes show small rectangular courts with painted lines, nets, fences, and often multiple adjacent courts.
+tennis_court	From overhead, tennis courts have long narrow rectangles, strong boundary markings, colored or gray surfaces, and regular spacing.
+tennis_court	The class is characterized by court-line geometry, central net line, enclosure fences, and recreational facility context.
+tennis_court	Typical objects include courts, nets, fences, paths, trees, nearby buildings, parking, and other sports areas.
+tennis_court	Remote sensing tennis court images show repeated rectangular sports surfaces with precise white line patterns.
+terrace	Terrace scenes contain stepped agricultural or hillside landforms, contour-following fields, retaining edges, and vegetation bands.
+terrace	Overhead terraces show parallel curved strips along slopes, alternating crop or soil textures, and terrain-adapted geometry.
+terrace	The class is characterized by layered slope patterns, contour farming, narrow field bands, and irregular mountainous context.
+terrace	Typical objects include terraced fields, paths, soil walls, crops, trees, villages, and hillside drainage lines.
+terrace	Remote sensing terrace images show human-shaped stepped landscapes following natural elevation contours.
+thermal_power_station	Thermal power station scenes contain large industrial buildings, cooling towers, chimneys, coal yards, conveyors, and power infrastructure.
+thermal_power_station	From above, the class shows heavy industrial layout, tall stacks, rectangular turbine halls, storage areas, and access roads.
+thermal_power_station	The scene is characterized by energy-production facilities, large roofs, dark material yards, cooling systems, and utility networks.
+thermal_power_station	Typical objects include cooling towers, smokestacks, coal piles, boilers, transformers, pipelines, rail access, and paved yards.
+thermal_power_station	Remote sensing thermal power stations show complex industrial texture and large-scale infrastructure dedicated to electricity generation.
+wetland	Wetland scenes contain shallow water, marsh vegetation, channels, mudflats, and irregular land-water mixtures.
+wetland	Overhead wetlands show patchy green and dark water texture, winding creeks, flooded areas, and soft natural boundaries.
+wetland	The class is characterized by mixed aquatic and vegetated surfaces, high moisture context, irregular patterns, and sparse buildings.
+wetland	Typical objects include marsh plants, ponds, tidal channels, reed beds, mud, small islands, and surrounding natural land.
+wetland	Remote sensing wetland images show complex hydrological texture with vegetation-water interleaving and organic spatial structure.

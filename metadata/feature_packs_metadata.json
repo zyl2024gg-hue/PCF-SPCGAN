@@ -1,0 +1,92 @@
+{
+  "checkpoints": {
+    "CLIP-ViT-B/16": {
+      "repo_id": "openai/clip-vit-base-patch16",
+      "huggingface_revision": "57c216476eefef5ab752ec549e440a49ae4ae5f3",
+      "feature_dim": 512,
+      "preprocessing": "CLIPImageProcessor default (resize shortest edge 224, center crop 224, RGB CLIP normalization)"
+    },
+    "RemoteCLIP-ViT-B/32": {
+      "repo_id": "chendelong/RemoteCLIP",
+      "huggingface_revision": "bf1d8a3ccf2ddbf7c875705e46373bfe542bce38",
+      "filename": "RemoteCLIP-ViT-B-32.pt",
+      "file_size_bytes": 605208421,
+      "sha256": "60014e395d930a3f2963d1d89c8522bf4ad56775571e4356e866864789af85c4",
+      "feature_dim": 512,
+      "preprocessing": "open_clip ViT-B-32 default validation transform"
+    }
+  },
+  "description_files_sha256": {
+    "aid_descriptions_v2.tsv": "2c00af8ff33d126b843aaaf2e8b8e6dce911fecb8f9019c63f2ad0cb98843359",
+    "aid_llm_descriptions.tsv": "b0d426138dae9cb97d51d7214096a430325aed5da671a113c933ff4cc64c97f8",
+    "nwpu_descriptions_v2.tsv": "b77c49b52065e0e5cfe24dc367bf55b8b6399999fbcf04d1e4d5a87a0bb1f25b",
+    "nwpu_llm_descriptions.tsv": "72ca9ea689be9370e7fc2c112439853b68152e83fa973ff9fd105e883b41a2e1"
+  },
+  "split_manifests_sha256": {
+    "aid_local_gzsl_v1.json": "185f9b52234fb91d48d19f7a3cea7535f54be4183a11b213467e777b93db697e",
+    "nwpu_resisc45_local_gzsl_v1.json": "76aaaee41a003295730aefeb150e30eeeae813643a59ed1c54cabfa45ce12884",
+    "revision_splits_manifest.json": "7d9b949a4c362e4c9f75ea8ed38b9398801079f40f383ee8ea42c2062085fb71"
+  },
+  "feature_packs": {
+    "aid_clip_vitb16_full.pth": {
+      "dataset": "AID",
+      "backbone": "CLIP-ViT-B/16",
+      "num_images": 10000,
+      "feature_dim": 512,
+      "num_classes": 30,
+      "prompt_sets": [
+        "generic_ensemble",
+        "llm_v1",
+        "llm_v2",
+        "plain_template"
+      ],
+      "file_size_bytes": 21319665,
+      "sha256": "51a4205a8fb07b74feda0826ebc7e7890f01a8be891402808ba1ecc74417c4d5"
+    },
+    "aid_remoteclip_vitb32_full.pth": {
+      "dataset": "AID",
+      "backbone": "RemoteCLIP-ViT-B-32",
+      "num_images": 10000,
+      "feature_dim": 512,
+      "num_classes": 30,
+      "prompt_sets": [
+        "generic_ensemble",
+        "llm_v1",
+        "llm_v2",
+        "plain_template"
+      ],
+      "file_size_bytes": 21319993,
+      "sha256": "e8d1800fb00ed68bf07499e0419bcf2c8a30aba11be681a570c4fcca6c9c14d6"
+    },
+    "nwpu_clip_vitb16_full.pth": {
+      "dataset": "NWPU-RESISC45",
+      "backbone": "CLIP-ViT-B/16",
+      "num_images": 31500,
+      "feature_dim": 512,
+      "num_classes": 45,
+      "prompt_sets": [
+        "generic_ensemble",
+        "llm_v1",
+        "llm_v2",
+        "plain_template"
+      ],
+      "file_size_bytes": 67109373,
+      "sha256": "366af10b84d278bbc92fef310a67b064edfd216b6582f6c0595d635092fc56f5"
+    },
+    "nwpu_remoteclip_vitb32_full.pth": {
+      "dataset": "NWPU-RESISC45",
+      "backbone": "RemoteCLIP-ViT-B-32",
+      "num_images": 31500,
+      "feature_dim": 512,
+      "num_classes": 45,
+      "prompt_sets": [
+        "generic_ensemble",
+        "llm_v1",
+        "llm_v2",
+        "plain_template"
+      ],
+      "file_size_bytes": 67109701,
+      "sha256": "284fa95d2076497a27bfcfc8242e3ed3e4ca39ec977ba0005cc5f1d56e763e9e"
+    }
+  }
+}

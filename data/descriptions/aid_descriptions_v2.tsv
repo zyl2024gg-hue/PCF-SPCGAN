@@ -1,0 +1,152 @@
+# Independent second description set (v2) for AID (30 classes, 5 descriptions per class)
+# Authored from class names alone prior to prompt-sensitivity evaluation.
+Airport	An aerial view of an airport featuring long straight runways, taxiways, and terminal aprons.
+Airport	Satellite imagery showing parked commercial airplanes next to airport terminals and hangars.
+Airport	Top-down transportation hub with broad concrete tarmac, painted runway lines, and service lanes.
+Airport	Overhead scene of aviation facilities surrounded by open grass strips and access roads.
+Airport	High-resolution remote sensing image of an airfield with linear pavement geometry and aircraft stands.
+BareLand	An aerial photograph of exposed dry soil and cleared earth with almost no vegetation.
+BareLand	Satellite view of barren ground with irregular sandy or gray patches and minimal structures.
+BareLand	Top-down remote sensing scene dominated by uncultivated dirt, construction earthwork, or rock.
+BareLand	Overhead imagery showing open cleared terrain with rough soil texture and scattered tracks.
+BareLand	High-resolution view of bare ground lacking buildings, crops, or dense canopy cover.
+BaseballField	An aerial view of a baseball field with a diamond-shaped dirt infield and green outfield grass.
+BaseballField	Satellite image showing curved outfield boundaries, pitcher mound, and surrounding fences.
+BaseballField	Top-down sports ground displaying symmetric baseball diamond geometry inside a park or school.
+BaseballField	Overhead remote sensing scene of a recreational baseball stadium or community diamond.
+BaseballField	High-resolution aerial photo of contrasting tan infield soil and manicured green turf.
+Beach	An aerial view of a sandy beach forming a bright strip between ocean water and coastal land.
+Beach	Satellite imagery showing shoreline waves, shallow turquoise surf, and curved sand coastline.
+Beach	Top-down coastal scene with pale sand texture bordering blue sea water and sparse vegetation.
+Beach	Overhead photo of a seaside beach with breaking foam, dunes, and occasional beachfront paths.
+Beach	High-resolution remote sensing view of a natural sandy shore meeting open water.
+Bridge	An aerial photograph of a bridge spanning across a river, channel, or roadway.
+Bridge	Satellite view of a long narrow linear deck connecting two banks over water or terrain.
+Bridge	Top-down infrastructure scene showing bridge lanes, piers, and approaching road ramps.
+Bridge	Overhead remote sensing image of a road or rail crossing suspended above a water body.
+Bridge	High-resolution view of an elongated engineered span with visible shadows on the surface below.
+Center	An aerial view of a dense urban center with tall buildings, plazas, and busy intersections.
+Center	Satellite imagery of a downtown core featuring closely spaced roofs and complex street networks.
+Center	Top-down cityscape showing civic buildings, public squares, and heavily paved central blocks.
+Center	Overhead scene of a high-density metropolitan center with mixed commercial and municipal structures.
+Center	High-resolution remote sensing image of a compact city center with minimal green cover.
+Church	An aerial view of a church complex with distinctive pitched or domed roofs and surrounding grounds.
+Church	Satellite photo showing a prominent religious building, courtyard, and adjacent parking or streets.
+Church	Top-down institutional scene featuring cross-shaped or symmetric church architecture in a town.
+Church	Overhead remote sensing image of a cathedral or parish church embedded in an urban neighborhood.
+Church	High-resolution aerial view of a large historic church roof, spire shadow, and walkways.
+Commercial	An aerial photograph of a commercial district with large flat-roofed stores and expansive parking lots.
+Commercial	Satellite view of shopping centers, office blocks, and wide paved areas lined with parked cars.
+Commercial	Top-down urban business zone characterized by rectangular retail buildings and wide access roads.
+Commercial	Overhead remote sensing scene of dense commercial plazas with high impervious surface coverage.
+Commercial	High-resolution imagery of retail malls, loading bays, and grid-like commercial streets.
+DenseResidential	An aerial view of a densely packed residential neighborhood with tightly spaced houses and narrow lanes.
+DenseResidential	Satellite imagery showing repetitive small building roofs arranged in compact urban blocks.
+DenseResidential	Top-down housing area with high roof coverage, tiny courtyards, and sparse trees.
+DenseResidential	Overhead remote sensing scene of crowded apartment blocks and closely aligned residential streets.
+DenseResidential	High-resolution aerial photo of fine-grained dense urban housing with minimal open space.
+Desert	An aerial view of an arid desert landscape with vast sand plains, dunes, and bare rocky terrain.
+Desert	Satellite imagery showing dry beige or reddish earth with rippled dune textures and no buildings.
+Desert	Top-down remote sensing scene of barren wilderness devoid of crops, water, or roads.
+Desert	Overhead photo of windswept desert sand, sparse dry scrub, and natural arid landforms.
+Desert	High-resolution view of extensive dry terrain with smooth sandy tones and subtle relief.
+Farmland	An aerial view of agricultural farmland divided into rectangular and irregular cultivated plots.
+Farmland	Satellite imagery showing crop rows, patchwork green and brown fields, and narrow farm roads.
+Farmland	Top-down rural scene with geometric field boundaries, irrigation channels, and plowed soil.
+Farmland	Overhead remote sensing photo of tiled agricultural parcels exhibiting seasonal vegetation patterns.
+Farmland	High-resolution view of organized croplands with striped plowing textures and field borders.
+Forest	An aerial photograph of a dense forest covered by continuous dark green tree canopies.
+Forest	Satellite imagery showing rough textured woodland with interlocking crowns and natural shadows.
+Forest	Top-down natural land-cover scene dominated by thick trees and lacking man-made structures.
+Forest	Overhead remote sensing view of unbroken forest foliage with organic uneven canopy variation.
+Forest	High-resolution aerial photo of lush woodland covering hills or plains with minimal clearings.
+Industrial	An aerial view of an industrial zone containing large factories, warehouses, and storage yards.
+Industrial	Satellite imagery showing big rectangular industrial roofs, chimneys, trucks, and utility piping.
+Industrial	Top-down manufacturing complex with wide concrete yards, loading docks, and sparse greenery.
+Industrial	Overhead remote sensing scene of heavy industrial plants arranged along transport corridors.
+Industrial	High-resolution view of production facilities, silos, tanks, and paved industrial lots.
+Meadow	An aerial view of an open green meadow with smooth grassy plains and very few trees or buildings.
+Meadow	Satellite imagery showing continuous natural pastureland without structured crop-row boundaries.
+Meadow	Top-down grassland scene featuring uniform soft green vegetation and subtle terrain paths.
+Meadow	Overhead remote sensing photo of broad uncultivated grassy fields and gentle natural edges.
+Meadow	High-resolution view of low herbaceous cover with smooth texture and minimal artificial features.
+MediumResidential	An aerial view of a medium-density residential area with houses, yards, trees, and local streets.
+MediumResidential	Satellite imagery showing evenly spaced suburban dwellings separated by lawns and driveways.
+MediumResidential	Top-down neighborhood with balanced roof footprints, green gardens, and organized road grids.
+MediumResidential	Overhead remote sensing scene of moderate-density housing with visible spacing between buildings.
+MediumResidential	High-resolution aerial photo of suburban residential blocks mixing rooftops and tree canopy.
+Mountain	An aerial view of rugged mountains with steep ridges, deep valleys, and prominent terrain shadows.
+Mountain	Satellite imagery showing irregular rocky slopes, elevation relief, and natural drainage networks.
+Mountain	Top-down topographic scene of mountainous land cover with forested or barren hillsides.
+Mountain	Overhead remote sensing photo of highland peaks, cliffs, and winding mountain ridges.
+Mountain	High-resolution view of rough natural terrain dominated by strong relief and shadow contrast.
+Park	An aerial view of an urban park containing green lawns, clustered trees, ponds, and winding paths.
+Park	Satellite imagery showing landscaped recreational open space surrounded by city streets.
+Park	Top-down public garden featuring mixed vegetation, walking trails, and small pavilions or courts.
+Park	Overhead remote sensing scene of vegetated parkland contrasting with nearby built-up blocks.
+Park	High-resolution aerial photo of planned green space with water features, lawns, and shaded walkways.
+Parking	An aerial photograph of a parking lot covered with neat rows of parked cars on asphalt pavement.
+Parking	Satellite imagery showing painted parking stalls, driving aisles, and densely lined vehicles.
+Parking	Top-down paved area characterized by repetitive small rectangular cars and regular lot geometry.
+Parking	Overhead remote sensing scene of large outdoor vehicle parking next to commercial or public buildings.
+Parking	High-resolution view of smooth gray tarmac filled with parallel lines of automobiles.
+Playground	An aerial view of a school or community playground with sports courts, tracks, and open activity grounds.
+Playground	Satellite imagery showing athletic fields, running oval, basketball courts, and adjacent buildings.
+Playground	Top-down recreational ground featuring painted court markings, turf or paved surfaces, and fences.
+Playground	Overhead remote sensing scene of organized outdoor play and sports facilities in a campus setting.
+Playground	High-resolution aerial photo of compact athletic tracks and multi-use playground courts.
+Pond	An aerial view of a small pond surrounded by green vegetation, fields, or shoreline banks.
+Pond	Satellite imagery showing a compact dark or greenish standing water body with irregular edges.
+Pond	Top-down water feature smaller than a lake, enclosed by embankments, trees, or rural land.
+Pond	Overhead remote sensing scene of calm enclosed water patches embedded in farmland or parkland.
+Pond	High-resolution view of a localized pond with sharp contrast between water surface and shore.
+Port	An aerial view of a maritime port with docks, piers, cargo ships, and stacked shipping containers.
+Port	Satellite imagery showing harbor wharves, cranes, moored vessels, and paved port terminals.
+Port	Top-down coastal logistics facility where straight concrete quays meet deep water basins.
+Port	Overhead remote sensing scene of a busy seaport with docked boats, jetties, and warehouse yards.
+Port	High-resolution aerial photo of linear harbor berths, container rows, and waterfront infrastructure.
+RailwayStation	An aerial view of a railway station with multiple parallel train tracks, platforms, and station roofs.
+RailwayStation	Satellite imagery showing converging rail lines, passenger canopies, and long trains at platforms.
+RailwayStation	Top-down rail transport hub featuring straight steel tracks, rail yards, and adjacent city roads.
+RailwayStation	Overhead remote sensing scene of a train depot with bundled parallel railway corridors and sheds.
+RailwayStation	High-resolution aerial photo of station buildings straddling wide multi-track rail corridors.
+Resort	An aerial view of a resort complex featuring swimming pools, villas, landscaped gardens, and leisure areas.
+Resort	Satellite imagery showing hotel buildings arranged around blue pools, courtyards, and green lawns.
+Resort	Top-down vacation site with clustered low-rise lodges, recreational paths, and scenic surroundings.
+Resort	Overhead remote sensing scene of a coastal or suburban resort combining hospitality roofs and greenery.
+Resort	High-resolution aerial photo of planned leisure architecture, manicured grounds, and pool decks.
+River	An aerial view of a winding river flowing through natural terrain, farmland, or urban banks.
+River	Satellite imagery showing a continuous meandering band of water bordered by vegetated riverbanks.
+River	Top-down hydrological scene featuring an elongated curving stream with varying channel width.
+River	Overhead remote sensing photo of a flowing waterway cutting across fields, forests, or towns.
+River	High-resolution view of a natural linear water course with smooth dark or muddy water texture.
+School	An aerial view of a school campus with rectangular classroom buildings, courtyards, and athletic fields.
+School	Satellite imagery showing institutional teaching blocks arranged around playgrounds and paved yards.
+School	Top-down educational complex featuring symmetric multi-wing buildings, walkways, and sports tracks.
+School	Overhead remote sensing scene of a school compound with organized roof layouts and open recreation space.
+School	High-resolution aerial photo of campus buildings, parking areas, and adjacent neighborhood streets.
+SparseResidential	An aerial view of a sparse residential area with isolated houses scattered across open land or trees.
+SparseResidential	Satellite imagery showing widely separated single homes surrounded by large yards, fields, or woods.
+SparseResidential	Top-down low-density housing scene where vegetation and open ground dominate over building roofs.
+SparseResidential	Overhead remote sensing photo of rural or exurban dwellings connected by narrow winding roads.
+SparseResidential	High-resolution aerial view of dispersed individual houses with generous open space between structures.
+Square	An aerial view of a public city square with open paved plaza space, geometric patterns, and monuments.
+Square	Satellite imagery showing a wide symmetrical urban plaza bordered by streets and civic buildings.
+Square	Top-down pedestrian square featuring decorative paving, landscaped beds, fountains, and walkways.
+Square	Overhead remote sensing scene of an open central plaza contrasting with surrounding dense buildings.
+Square	High-resolution aerial photo of a formal geometric town square with radiating pathways.
+Stadium	An aerial view of a large sports stadium with tiered spectator stands surrounding an oval field or track.
+Stadium	Satellite imagery showing an elliptical or circular arena roof enclosing a green playing pitch.
+Stadium	Top-down athletic venue characterized by monumental symmetric seating bowls and surrounding parking.
+Stadium	Overhead remote sensing scene of a major stadium structure with distinctive curved architecture.
+Stadium	High-resolution aerial photo of an enclosed sports arena featuring stadium stands and field markings.
+StorageTanks	An aerial view of industrial storage tanks appearing as clusters of bright circular cylindrical roofs.
+StorageTanks	Satellite imagery showing grouped white or metallic round oil and chemical tanks in containment yards.
+StorageTanks	Top-down petrochemical depot featuring regular arrays of circular tanks connected by pipelines.
+StorageTanks	Overhead remote sensing scene of cylindrical storage silos casting crisp shadows on paved ground.
+StorageTanks	High-resolution aerial photo of circular tank farms surrounded by bund walls and service roads.
+Viaduct	An aerial view of an elevated viaduct carrying multi-lane highways or railways over roads and terrain.
+Viaduct	Satellite imagery showing curving elevated concrete roadways, interchange ramps, and underpass shadows.
+Viaduct	Top-down urban transportation structure with sweeping overpass decks crossing streets or rails.
+Viaduct	Overhead remote sensing scene of raised bridge-like road corridors supported above ground level.
+Viaduct	High-resolution aerial photo of elevated expressway decks and looping highway viaducts.
